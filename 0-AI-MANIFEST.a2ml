@@ -7,7 +7,7 @@
 
 ## Workflow
 1. Inspect `.machine_readable/descriptiles/STATE.a2ml` for blockers and next actions.
-2. Respect any constraints listed inside `.machine_readable/descriptiles/AGENTIC.a2ml` when tooling changes are requested.
+2. Respect any constraints listed inside `.machine_readable/descriptiles/AGENTIC.deed` (see `.machine_readable/descriptiles/README.adoc`) when tooling changes are requested.
 3. After finishing edits, update STATE with your outcomes and commit with a concise, imperative message.
 
 ## Delivery Promises
